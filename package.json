@@ -4,6 +4,7 @@
   "type": "module",
   "private": true,
   "scripts": {
+    "update-readme": "bun ./scripts/update-readme.js",
     "test:vitest": "vitest run --coverage",
     "test:bun": "bun test --coverage --filter=**/*.bun.test.ts"
   },
